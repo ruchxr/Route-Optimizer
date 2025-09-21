@@ -1,0 +1,8 @@
+Flask>=2.0
+osmnx>=1.2
+networkx>=2.8
+shapely
+geopandas
+numpy
+requests
+gunicorn
